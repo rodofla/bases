@@ -1,0 +1,22 @@
+/* Hero page — scoped layout and definition list */
+.hero-page {
+  max-width: 28rem;
+}
+
+.hero-page__list {
+  margin: 0;
+}
+
+.hero-page__list dt {
+  font-weight: 600;
+  color: var(--bs-secondary-color);
+}
+
+.hero-page__list dd {
+  margin-left: 0;
+  margin-bottom: 0.75rem;
+}
+
+.hero-page__list dd:last-child {
+  margin-bottom: 0;
+}
